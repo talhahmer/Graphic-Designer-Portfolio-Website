@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.png">
+    <link rel="stylesheet" href="/assets/css/blog.css">
+    <!-- Icon Font -->
+    <link rel="stylesheet" href="/assets/css/icofont.min.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <!-- Swiper -->
+    <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css">
+    <!-- Main css -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+    
+    
+</head>
+<body>
+    <!-- Header Section Starts Here -->
+<header>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <nav class="menu">
+                    <div class="menu__logo">
+                        <a href="index.html">Shariq</a>
+                    </div>
+                    <div class="menu__bar">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="menu-data">
+                        <li><a href="index.html" class="active-menu">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown" >
+                          <a href="#" class="menu-data" >Portfolio</a>
+                          <div class="dropdown-content" >
+                            <a href="graphicdesign.html">Graphic Design</a>
+                            <a href="ui-ux-design.html">UI/UX Design</a>
+                            <a href="socialmedia.html">Social Media</a>
+                          </div>
+                        </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                      </ul>
+                    <div class="menu-button">
+                        <a href="contact.html" class="btn">Hire Me</a>
+                    </div>
+                </nav>
+                <div class="mobile-menu">
+                    <ul class="mobile-menu__main">
+                        <li><a href="index.html" class="active-menu">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropbtn">Portfolio</a>
+                            <div class="dropdown-content">
+                              <a href="graphic-design.html">Graphic Design</a>
+                              <a href="ui-ux-design.html">UI/UX Design</a>
+                              <a href="socialmedia.html">Social Media</a>
+                            </div>
+                          </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="mobile-menu__button">
+                        <a href="contact.html" class="btn">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- Header Section Ends Here-->
+<br>
+
+    <!-- Blog Section Starts Here-->
+    <div class="blog-container">
+        <div class="blog-post" id="blog1">
+          <img class="blog-image" src="assets/images/Blog/Mastering typography.png" alt="Blog 1 Image">
+          <div class="blog-topic">Mastering Typography for Graphic and UI/UX Design</div>
+          <div class="blog-date">June 1, 2023</div>
+        </div>
+    
+        <div class="blog-post" id="blog2">
+          <img class="blog-image" src="assets/images/Blog/Graphic design trends.png" alt="Blog 2 Image">
+          <div class="blog-topic">Exploring the Evolution of Graphic Design Trends</div>
+          <div class="blog-date">June 2, 2023</div>
+        </div>
+      </div>
+    
+      <div class="blog-container">
+        <div class="blog-post" id="blog3">
+          <img class="blog-image" src="assets/images/Blog/Visual Storytelling.png" alt="Blog 3 Image">
+          <div class="blog-topic">The Art of Visual Storytelling in Design</div>
+          <div class="blog-date">June 3, 2023</div>
+        </div>
+    
+        <div class="blog-post" id="blog4">
+          <img class="blog-image" src="assets/images/Blog/Color Psychology.png" alt="Blog 4 Image">
+          <div class="blog-topic">Impact of Color Psychology in Graphic and UI/UX Design</div>
+          <div class="blog-date">June 4, 2023</div>
+        </div>
+      </div>
+    <!-- Blog Section Ends Here-->
+    <script>
+        // Get references to the div elements
+var blog1 = document.getElementById("blog1");
+var blog2 = document.getElementById("blog2");
+var blog3 = document.getElementById("blog3");
+var blog4 = document.getElementById("blog4");
+
+// Attach click event listeners to each div
+blog1.addEventListener("click", function() {
+  window.location.href = "blog1.html";
+});
+
+blog2.addEventListener("click", function() {
+  window.location.href = "blog2.html";
+});
+
+blog3.addEventListener("click", function() {
+  window.location.href = "blog3.html";
+});
+
+blog4.addEventListener("click", function() {
+  window.location.href = "blog4.html";
+});
+
+    </script>
+</html>

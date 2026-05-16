@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Typography for Graphic and UI/UX Design</title>
+    <link rel="icon" type="image/x-icon" href="/assets/images/favicon.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <style>
+      .blogpost {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+      }
+      
+      h1 {
+        color: #000000;
+        text-align: center;
+      }
+      
+      p {
+        color: #666;
+        line-height: 1.5;
+      }
+      
+      .author {
+        color: #999;
+        float: right;
+      }
+      
+      .date {
+        color: #999;
+        float: left;
+      }
+      
+      .image-container {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+      
+      .share-button {
+        background-color: #4762bf;
+        color: #fff;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-left: 10px;
+      }
+      
+      .social-icons {
+        margin-top: 20px;
+        display: none;
+      }
+      
+      .social-icons a {
+        display: inline-block;
+        margin-right: 10px;
+      }
+      
+      .copy-link {
+        margin-top: 10px;
+        font-size: 14px;
+        display: none;
+      }
+      
+      .share-modal {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        visibility: hidden;
+        opacity: 0;
+        transition: visibility 0s, opacity 0.3s;
+        z-index: 9999;
+      }
+      
+      .share-modal.visible {
+        visibility: visible;
+        opacity: 1;
+      }
+      
+      .share-modal-content {
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 5px;
+        text-align: center;
+        position: relative;
+      }
+      
+      .close-button {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: none;
+        border: none;
+        font-size: 18px;
+        color: #888;
+        cursor: pointer;
+      }
+      
+      .back-button {
+        background-color: #ccc;
+        color: #333;
+        border: none;
+        padding: 10px 20px;
+        border-radius: 5px;
+        cursor: pointer;
+        margin-right: 10px;
+        
+      }
+      
+      .buttons-container {
+        text-align: center;
+      }
+      
+      @media only screen and (max-width: 600px) {
+        .date, .author, .share-button, .back-button {
+          float: none;
+          display: block;
+          margin-bottom: 10px;
+        }
+        
+        .share-button {
+          margin-left: auto;
+          margin-right: auto;
+        }
+        
+        .back-button {
+          margin-left: auto;
+          margin-right: auto;
+        }
+      }
+    </style>
+    <!-- Icon Font -->
+    <link rel="stylesheet" href="/assets/css/icofont.min.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="/assets/css/bootstrap.min.css">
+    <!-- Swiper -->
+    <link rel="stylesheet" href="/assets/css/swiper-bundle.min.css">
+    <!-- Main css -->
+    <link rel="stylesheet" href="/assets/css/main.css">
+    
+    
+</head>
+<body>
+    <!-- Header Section Starts Here -->
+<header>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-12">
+                <nav class="menu">
+                    <div class="menu__logo">
+                        <a href="index.html">Shariq</a>
+                    </div>
+                    <div class="menu__bar">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul class="menu-data">
+                        <li><a href="index.html" class="active-menu">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown" >
+                          <a href="#" class="menu-data" >Portfolio</a>
+                          <div class="dropdown-content" >
+                            <a href="graphicdesign.html">Graphic Design</a>
+                            <a href="ui-ux-design.html">UI/UX Design</a>
+                            <a href="socialmedia.html">Social Media</a>
+                          </div>
+                        </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                      </ul>
+                    <div class="menu-button">
+                        <a href="contact.html" class="btn">Hire Me</a>
+                    </div>
+                </nav>
+                <div class="mobile-menu">
+                    <ul class="mobile-menu__main">
+                        <li><a href="index.html" class="active-menu">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li class="dropdown">
+                            <a href="#" class="dropbtn">Portfolio</a>
+                            <div class="dropdown-content">
+                              <a href="graphic-design.html">Graphic Design</a>
+                              <a href="ui-ux-design.html">UI/UX Design</a>
+                              <a href="socialmedia.html">Social Media</a>
+                            </div>
+                          </li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="mobile-menu__button">
+                        <a href="contact.html" class="btn">Hire Me</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+<!-- Header Section Ends Here-->
+
+
+
+<!-- Blog Post Start Here -->
+<div class="blogpost">
+<h1 style="font-size:xxx-large;">Exploring the Evolution of Graphic Design Trends</h1>
+<br>
+  <div class="image-container">
+    <img src="assets/images/Blog/Graphic design trends.png" alt="Blog Post Image" width="800">
+  </div>
+  
+  <p>
+    <b>Introduction</b><br>
+
+    Graphic design is a constantly evolving field, influenced by cultural shifts, technological advancements, and creative experimentation. Over the years, various design trends have emerged, each reflecting the aesthetic sensibilities and design preferences of its time. In this blog, we will delve into the fascinating journey of graphic design trends, exploring their evolution from classic to modern styles and examining the factors that have shaped their development. <br>
+    <br>
+    <b>1.Classic Design Trends</b> <br>
+    <b>a)</b> Art Deco (1920s-1930s): Inspired by geometric shapes, bold typography, and luxurious ornamentation, Art Deco exuded elegance and sophistication. This design movement flourished in the roaring twenties and represented the spirit of modernity, glamour, and opulence. <br>
+    
+    <b>b)</b> Swiss Style (1940s-1960s): Also known as the International Typographic Style, Swiss design emphasized simplicity, readability, and grid-based layouts. It embraced clean lines, sans-serif typefaces, and a minimalist approach, focusing on clarity and functionality. <br>
+    <br>
+    <b>2.Mid-Century Modern Design Trends</b> <br>
+    <b>a)</b> Pop Art (1950s-1960s): Pop Art celebrated popular culture, incorporating bold colors, playful typography, and collage techniques. It challenged traditional artistic conventions, blurring the lines between high and low art, and embraced mass production and consumerism. <br>
+    
+    <b>b)</b> Psychedelic Art (1960s-1970s): Influenced by the counterculture and the emergence of LSD, psychedelic art embraced vibrant colors, intricate patterns, distorted typography, and mind-bending visual effects. It aimed to visually represent the hallucinatory experiences of the era. <br>
+    <br>
+    <b>3.Postmodern and Contemporary Design Trends</b> <br>
+    <b>a)</b> Postmodernism (1970s-1980s): Postmodern design rebelled against the strict rules of modernism. It embraced eclecticism, irony, and juxtaposition. Postmodern designs often featured bright colors, unconventional layouts, and a mix of historical and contemporary references.<br>
+    
+    <b>b)</b> Grunge (1990s): Born out of the music scene, grunge design reflected a raw, DIY aesthetic. It incorporated distressed textures, chaotic layouts, and hand-drawn elements to convey a rebellious and edgy atmosphere. <br>
+    
+    <b>c)</b> Flat Design (2000s-2010s): With the rise of digital interfaces, flat design gained prominence. It focused on minimalism, simplicity, and the elimination of excessive embellishments. Flat design employed clean lines, vibrant colors, and iconography to create visually pleasing and user-friendly digital experiences. <br>
+    
+    <b>d)</b> Material Design (2014-present): Developed by Google, Material Design aimed to create a consistent and intuitive user interface across various devices. It emphasized depth, realistic motion, and subtle animations, providing a tactile and interactive experience for users. <br>
+    <br>
+    <b>4.Current and Future Trends</b> <br>
+    <b>a)</b> Minimalism and Simplification: Minimalistic design continues to be popular, with an emphasis on clean aesthetics, ample white space, and straightforward layouts. The focus is on essential elements and clear communication. <br>
+    
+    <b>b)</b> Bold Typography: Typography has become a focal point in design, with designers experimenting with oversized, expressive, and custom typefaces to create visual impact and establish brand identity. <br>
+    
+    <b>c)</b> Authenticity and Sustainability: As societal and environmental concerns grow, there is a shift towards authentic and sustainable design. Brands are embracing ethical practices, incorporating organic shapes, earthy colors, and eco-friendly materials. <br>
+    
+    <b>d)</b> Dark Mode: With the increasing prevalence of devices with OLED screens, dark mode design has gained popularity. Dark backgrounds not only save battery life but also create a sleek and modern aesthetic. <br>
+    <br>
+    <b>Conclusion</b> <br>
+    
+    The evolution of graphic design trends reflects the dynamic nature of the field and its responsiveness to cultural, technological, and artistic influences. From the classic elegance of Art Deco to the digital minimalism of Material Design, each trend represents a unique moment in time. As we move forward, graphic design will continue to evolve, influenced by emerging technologies, social shifts, and the ever-changing needs and preferences of designers and audiences. By understanding the evolution of these trends, designers can embrace innovation while maintaining a solid foundation in the rich history of graphic design. 
+  </p>
+  <br>
+  <br>
+  <div class="date+author">
+    <span class="date">Published on June 2, 2023</span>
+    <span class="author">Written by Shariq Awan</span>
+  </div>
+  
+  <br>
+  <br>
+  <br>
+  
+  <div class="buttons-container">
+    <button class="back-button" onclick="redirectToBlog()">Back</button>
+    <button class="share-button">Share</button>
+  </div>
+  
+  <div class="share-modal">
+    <div class="share-modal-content">
+      <button class="close-button">&times;</button>
+      <h2 style="font-size:larger;">Share on Social Media</h2>
+      <div class="social-icons">
+
+  <a href="https://www.facebook.com/share.php?u=http://shariqawan.epizy.com/blog.html" target="_blank" style="text-decoration: none;">
+          <i class="fa fa-facebook" style="font-size: 24px; color: rgb(18, 18, 245);"></i>
+        </a>
+
+  <a href="https://twitter.com/intent/tweet?url=http://shariqawan.epizy.com/blog.html" target="_blank" style="text-decoration: none;">
+          <i class="fa fa-twitter" style="font-size: 24px; color: #1DA1F2;"></i>
+        </a>
+
+  <a href="https://www.linkedin.com/sharing/share-offsite/?url=http://shariqawan.epizy.com/blog.html" target="_blank" style="text-decoration: none;">
+          <i class="fa fa-linkedin" style="font-size: 24px; color: #0077B5;"></i>
+        </a>
+
+  <a href="https://reddit.com/submit?url=http://shariqawan.epizy.com/blog.html" target="_blank" style="text-decoration: none;">
+          <i class="fa fa-reddit" style="font-size: 24px; color: #FF4500;"></i>
+        </a>
+
+      </div>
+      <p class="copy-link">Or copy this link: <input type="text" value="URL_TO_SHARE" readonly></p>
+    </div>
+  </div>
+</div>
+  
+  <script>
+    const shareButton = document.querySelector('.share-button');
+    const shareModal = document.querySelector('.share-modal');
+    const socialIcons = document.querySelector('.social-icons');
+    const copyLink = document.querySelector('.copy-link');
+    const closeButton = document.querySelector('.close-button');
+    const backButton = document.querySelector('.back-button');
+    const urlToShare = "http://shariqawan.epizy.com/blog.html"; // Replace with the actual URL of your blog post
+    
+    shareButton.addEventListener('click', () => {
+      shareModal.classList.add('visible');
+      socialIcons.style.display = 'block';
+      copyLink.style.display = 'block';
+    });
+    
+    copyLink.querySelector('input').value = urlToShare;
+    
+    closeButton.addEventListener('click', () => {
+      shareModal.classList.remove('visible');
+      socialIcons.style.display = 'none';
+      copyLink.style.display = 'none';
+    });
+    
+    document.addEventListener('click', (event) => {
+      if (!shareModal.contains(event.target) && event.target !== shareButton) {
+        shareModal.classList.remove('visible');
+        socialIcons.style.display = 'none';
+        copyLink.style.display = 'none';
+      }
+    });
+    
+    function redirectToBlog() {
+      window.location.href = "blog.html"; // Replace with the actual link to your blog.html page
+    }
+  </script>
+<!-- Blog Post End Here -->
+
+</html>
